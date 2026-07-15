@@ -4,7 +4,7 @@ Site do plano de produto da **Plataforma Acqua 360°** (marca **Acqua Imobi**): 
 
 Este repositório é um site estático, sem build e sem dependências externas:
 
-- `index.html` — o site completo (fontes e logos embutidos, tema claro e escuro)
+- `index.html` — o site completo (fontes e logo embutidos, tema claro e escuro)
 - `PLANO.md` — versão em markdown do plano de produto
 
 ## Deploy no Vercel
